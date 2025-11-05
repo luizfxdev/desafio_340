@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dovahkiin vs. Dragão Ancião</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Vídeo de fundo -->
+    <video id="background-video" autoplay loop muted playsinline>
+      <source src="assets/background.mp4" type="video/mp4" />
+    </video>
+
+    <!-- Controles de Áudio -->
+    <div class="audio-controls">
+      <button id="play-audio" class="audio-btn" title="Tocar música">🎵</button>
+      <button id="pause-audio" class="audio-btn" title="Pausar música">⏸️</button>
+    </div>
+
+    <!-- Áudio de fundo -->
+    <audio id="theme-audio" loop>
+      <source src="assets/theme.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Container Principal -->
+    <div class="container">
+      <!-- Logo -->
+      <div class="logo-container">
+        <img src="assets/logo.png" alt="Logo Skyrim" class="logo" />
+      </div>
+
+      <!-- Título -->
+      <h1 class="title">Dovahkiin vs. Dragão Ancião</h1>
+      <p class="subtitle">Use o grito Dragonrend para capturar o dragão!</p>
+
+      <!-- Input para entrada -->
+      <div class="input-section">
+        <label for="elemento-atual">Elemento Inicial:</label>
+        <input type="text" id="elemento-atual" placeholder="Ex: fogo" autocomplete="off" />
+
+        <label for="comandos">Comandos (separados por vírgula):</label>
+        <input type="text" id="comandos" placeholder="Ex: mudar, mudar, capturar" autocomplete="off" />
+      </div>
+
+      <!-- Botões -->
+      <div class="buttons">
+        <button id="combater-btn" class="glow-on-hover" type="button">
+          <img src="assets/1.svg" alt="Ícone Combater" class="btn-icon" />
+          COMBATER
+        </button>
+        <button id="retornar-btn" class="glow-on-hover" type="button">
+          <img src="assets/2.svg" alt="Ícone Retornar" class="btn-icon" />
+          RETORNAR
+        </button>
+      </div>
+
+      <!-- Seção de Resultado -->
+      <div id="resultado-section" class="resultado-section">
+        <h2>Resultado da Batalha</h2>
+        <div id="resultado-conteudo" class="resultado-conteudo"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
